@@ -2,7 +2,7 @@
 
 # Traffic prediction
 
-![Python](https://img.shields.io/badge/Python-4a2fa8?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-4a2fa8?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-4a2fa8?style=flat-square&logo=scikitlearn&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-4a2fa8?style=flat-square&logo=jupyter&logoColor=white)
+![Python](docs/badges/python-4a2fa8.svg) ![pandas](docs/badges/pandas-4a2fa8.svg) ![scikit-learn](docs/badges/scikit-learn-4a2fa8.svg) ![Jupyter](docs/badges/jupyter-4a2fa8.svg)
 
 A university project from 2023-2024: can you tell how heavy traffic will be from the day and hour?
 
