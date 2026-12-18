@@ -1,8 +1,8 @@
-![When is traffic heavy? Average vehicles by day and hour](docs/banner.png)
+![Traffic prediction: average vehicles by day and hour](docs/banner.png)
 
 # Traffic prediction
 
-![Python](docs/badges/python-4a2fa8.svg) ![pandas](docs/badges/pandas-4a2fa8.svg) ![scikit-learn](docs/badges/scikit-learn-4a2fa8.svg) ![Jupyter](docs/badges/jupyter-4a2fa8.svg)
+![Python](docs/badges/python-59636e.svg) ![pandas](docs/badges/pandas-59636e.svg) ![scikit-learn](docs/badges/scikit-learn-59636e.svg) ![Jupyter](docs/badges/jupyter-59636e.svg)
 
 A university project from 2023-2024: can you tell how heavy traffic will be from the day and hour?
 
